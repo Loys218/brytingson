@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="product-images">
+        <img src="pic1.jpg" class="main-img" id="mainImage">
+
+        <div class="thumbnails">
+            <img src="pic3.jpg">
+            <img src="pic4.jpg" onclick="changeImage(this)">
+            <img src="pic5.jpg" onclick="changeImage(this)">
+        </div>
+    </div>
+
+
+    <div class="product-details">
+        <h1>Bry's Sneakers</h1>
+        <p class="price">₱10,999</p>
+        <p class="desc">Comfortable and stylish sneakers perfect for sport and everyday wear.</p>
+
+        <label>Size:</label>
+        <select>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+
+ 
+        <label>Quantity:</label>
+        <input type="number" value="1" min="1">
+
+        <button>Add to Cart</button>
+        <button>Buy</button>
+
+        <div class="tabs">
+            <input type="radio" name="tab" id="desc" checked>
+            <label for="desc">Description</label>
+
+            <input type="radio" name="tab" id="review">
+            <label for="review">Reviews</label>
+
+            <div class="tab-content" id="desc-content">
+                <p>This product is made with high-quality materials.</p>
+            </div>
+
+            <div class="tab-content" id="review-content">
+                <p>⭐⭐⭐⭐☆ - Very comfortable, Good for hooping!</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function changeImage(img){
+    document.getElementById("mainImage").src = img.src;
+}
+</script>
+
+</body>
+</html>
